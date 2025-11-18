@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Profile - Bakre Khalid</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans leading-relaxed">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="mb-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800">Academic Performance Profile</h1>
+            <h2 class="text-3xl md:text-4xl font-semibold text-blue-800">Bakre Khalid</h2>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-800 pb-2 mb-4">Candidate Snapshot</h3>
+                <ul class="space-y-3 text-lg">
+                    <li><strong>Name:</strong> Bakre Khalid</li>
+                    <li><strong>Admission No:</strong> THS/2022/0215</li>
+                    <li><strong>Department:</strong> Business/Commercial</li>
+                    <li><strong>Rating:</strong> Excellent</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center justify-center">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Overall GPA (SS1 & SS2)</h3>
+                <div class="chart-container max-w-xs h-64 max-h-64">
+                    <canvas id="gpaDonutChart"></canvas>
+                </div>
+                <p class="text-5xl font-bold text-blue-800 mt-4">4.25 / 5.0</p>
+            </div>
+
+            <div class="bg-blue-800 text-white rounded-lg shadow-lg p-6 flex flex-col items-center justify-center text-center">
+                <h3 class="text-2xl font-bold text-white mb-4">SS3 Projection</h3>
+                <p class="text-5xl font-bold mt-4">4.40 - 4.60</p>
+                <p class="text-lg text-blue-100 mt-2">Projected Final Year GPA</p>
+                <p class="text-sm text-blue-200 mt-4">Based on high performance in all core Business subjects.</p>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 md:col-span-2">
+                <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-800 pb-2 mb-4">GPA Trend: SS1 to SS2</h3>
+                <p class="text-base text-gray-700 mb-4">
+                    Bakre Khalid's academic record shows a positive and consistent upward trend, demonstrating increasing focus and mastery as he progressed from SS1 to SS2.
+                </p>
+                <div class="chart-container max-w-2xl h-80 max-h-80 mx-auto">
+                    <canvas id="gpaTrendChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-800 pb-2 mb-4">Other Areas of Excellence</h3>
+                <p class="text-base text-gray-700 mb-4">
+                    Beyond his core curriculum, Bakre has excelled in several other key subjects, notably improving his Computer Studies grade significantly.
+                </p>
+                <ul class="list-none space-y-3 mt-4 text-lg">
+                    <li class="flex items-center"><span class="text-xl mr-3">🏆</span> <strong>Civic Education:</strong> 5.0 ➔ 5.0</li>
+                    <li class="flex items-center"><span class="text-xl mr-3">🏆</span> <strong>Computer Studies:</strong> 4.0 ➔ 5.0</li>
+                    <li class="flex items-center"><span class="text-xl mr-3">🏆</span> <strong>Islamic Studies:</strong> 5.0 ➔ 5.0</li>
+                    <li class="flex items-center"><span class="text-xl mr-3">🏆</span> <strong>Qur'an:</strong> 5.0 ➔ 5.0</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 md:col-span-3">
+                <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-800 pb-2 mb-4">Core Business Subject Performance</h3>
+                <p class="text-base text-gray-700 mb-4">
+                    As a Business Department student, Bakre demonstrates exceptional and highly consistent performance in all four of his core subjects. He has maintained a GPA of 4.0 or 5.0 in every one of these subjects across both academic years, indicating a strong aptitude and dedication to his chosen field.
+                </p>
+                <div class="chart-container max-w-5xl h-96 max-h-96 mx-auto">
+                    <canvas id="coreSubjectsChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 md:col-span-2">
+                <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-800 pb-2 mb-4">Academic Context</h3>
+                <p class="text-base text-gray-700">
+                    The lower Grade Points (3.0) seen in subjects like Mathematics, Further Mathematics, and Physics occurred during the SS1 introductory phase. These subjects are not part of the core Business curriculum and were discontinued as the student streamlined.
+                    <br><br>
+                    Therefore, the student's performance in his core Business subjects (Government, Commerce, Financial Accounting, Economics) is the most accurate and relevant predictor of his academic capability and future success.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-800 pb-2 mb-4">Head of School Recommendation</h3>
+                <p class="text-base text-gray-700">
+                    Bakre Khalid possesses the academic focus, consistency, and clear aptitude within his chosen Business stream to be a highly successful scholarship recipient. His consistently high GPA, especially in demanding core subjects, makes him an outstanding candidate.
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-6 md:col-span-3">
+                <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-800 pb-2 mb-4">Grade Point Rating Key</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full mt-4 text-left min-w-full">
+                        <thead class="bg-blue-800 text-white">
+                            <tr>
+                                <th class="p-3">Score Range</th>
+                                <th class="p-3">Grade Point</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y">
+                            <tr class="bg-gray-50">
+                                <td class="p-3">75 and Above</td>
+                                <td class="p-3">5.0</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3">60 – 74</td>
+                                <td class="p-3">4.0</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="p-3">50 – 59</td>
+                                <td class="p-3">3.0</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3">40 – 49</td>
+                                <td class="p-3">2.0</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="p-3">0 – 39</td>
+                                <td class="p-3">1.0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+
+            const colorDeepBlue = '#004AAD';
+            const colorBrightBlue = '#0065D3';
+            const colorLightBlue = '#41AFFF';
+            const colorVLightBlue = '#74CFFF';
+            const colorGray = '#E5E7EB';
+
+            const mandatoryTooltipConfig = {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            const gpaDonutCtx = document.getElementById('gpaDonutChart').getContext('2d');
+            new Chart(gpaDonutCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Overall GPA', 'Remaining'],
+                    datasets: [{
+                        data: [4.25, 5.0 - 4.25],
+                        backgroundColor: [colorDeepBlue, colorGray],
+                        borderColor: ['#FFFFFF', '#FFFFFF'],
+                        borderWidth: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        tooltip: mandatoryTooltipConfig.plugins.tooltip
+                    }
+                }
+            });
+
+            const gpaTrendCtx = document.getElementById('gpaTrendChart').getContext('2d');
+            new Chart(gpaTrendCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['SS1 (2023/2024)', 'SS2 (2022/2023)'],
+                    datasets: [{
+                        label: 'GPA',
+                        data: [4.21, 4.29],
+                        backgroundColor: [colorLightBlue, colorDeepBlue],
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            min: 4.0,
+                            max: 5.0,
+                            title: {
+                                display: true,
+                                text: 'GPA (out of 5.0)'
+                            }
+                        }
+                    },
+                    plugins: {
+                        tooltip: mandatoryTooltipConfig.plugins.tooltip,
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+
+            const coreSubjectsCtx = document.getElementById('coreSubjectsChart').getContext('2d');
+            const wrappedFinAcct = ['Financial', 'Accounting'];
+            const coreLabels = ['Government', 'Commerce', wrappedFinAcct, 'Economics'];
+
+            new Chart(coreSubjectsCtx, {
+                type: 'bar',
+                data: {
+                    labels: coreLabels,
+                    datasets: [
+                        {
+                            label: 'SS1 GPA (2023/24)',
+                            data: [5.0, 5.0, 4.0, 4.0],
+                            backgroundColor: colorLightBlue,
+                            borderRadius: 4
+                        },
+                        {
+                            label: 'SS2 GPA (2022/23)',
+                            data: [5.0, 5.0, 4.0, 4.0],
+                            backgroundColor: colorDeepBlue,
+                            borderRadius: 4
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            min: 3.0,
+                            max: 5.0,
+                            title: {
+                                display: true,
+                                text: 'GPA (out of 5.0)'
+                            }
+                        }
+                    },
+                    plugins: {
+                        tooltip: mandatoryTooltipConfig.plugins.tooltip,
+                        legend: {
+                            position: 'top',
+                        }
+                    }
+                }
+            });
+
+        });
+    </script>
+
+</body>
+</html>
